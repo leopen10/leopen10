@@ -1,18 +1,17 @@
 # Leonel-Magloire PENGOU MBA
-### Cloud & DevOps Engineer | AWS · Kubernetes · CI/CD · Terraform
+### Systèmes, Réseaux & Cloud | Linux · AWS · Docker · CI/CD · Terraform
 ```bash
 $ whoami
-> Cloud & DevOps Engineer • 21 months production experience • Open to internship/alternance
+> Étudiant en Mastère Systèmes, Réseaux & Cloud (ESGI, alternance) • Recherche une alternance de 12 à 24 mois • Disponible immédiatement
 ```
 
 ---
 
-## 🚀 About me
+## 🚀 À propos
 
-Étudiant en Licence Cybersécurité & Cloud (ESTIAM Paris), je construis des infrastructures
-cloud robustes et des pipelines CI/CD automatisés. 4 projets hands-on sur GitHub.
+Étudiant en Mastère Systèmes, Réseaux et Cloud Computing à l’ESGI (cursus en alternance, 2026-2028). J’ai travaillé comme Technicien Support Réseaux chez CAMTEL (nov. 2024 - juil. 2025) et comme stagiaire Automatisation & Infrastructure Linux chez WIN TECHNOLOGY (2024). Je construis des projets pratiques autour de Linux, du cloud et du CI/CD.
 
-- 🎯 Disponible pour **stage/alternance DevOps** dès mars 2026
+- 🎯 Recherche une **alternance de 12 à 24 mois**, disponible immédiatement
 - 🌍 Mobilité internationale
 - 📍 Basé à Lyon, France
 
@@ -23,8 +22,8 @@ cloud robustes et des pipelines CI/CD automatisés. 4 projets hands-on sur GitHu
 **Cloud & Infrastructure**
 
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
 **CI/CD & Monitoring**
@@ -42,14 +41,14 @@ cloud robustes et des pipelines CI/CD automatisés. 4 projets hands-on sur GitHu
 
 ---
 
-## 📂 Featured Projects
+## 📂 Projets
 
-| Projet | Description | Stack | Résultat |
-|--------|-------------|-------|----------|
-| [CI/CD Pipeline — 5 Microservices](https://github.com/leopen10/test-devops) | Pipeline end-to-end GitHub Actions + Docker Swarm + Traefik | GitHub Actions, Docker, Prometheus | **-60% time-to-deploy** |
-| [Kubernetes Flask HA](https://github.com/leopen10/kubernetes) | Cluster K8s avec HPA, healthchecks, Ingress Controller | Kubernetes, Flask, Python | **0 downtime** |
-| [AWS Infrastructure Multi-AZ](https://github.com/leopen10/aws-test-projet-build) | VPC multi-AZ, ALB, Auto Scaling 2–10 instances EC2 | AWS, Terraform, CloudWatch | **< 5€/mois, 99.9% dispo** |
-| [Django + Docker sur EC2](https://github.com/leopen10/django-ecom) | Nginx + HTTPS + CI/CD automatisé | Docker, EC2, Nginx, Certbot | **Deploy automatisé** |
+| Projet | Description | Stack |
+|--------|-------------|-------|
+| [CI/CD Pipeline — 5 microservices](https://github.com/leopen10/test-devops) | Pipeline GitHub Actions, déploiement Docker Swarm, reverse proxy Traefik | GitHub Actions, Docker, Prometheus |
+| [Kubernetes Flask](https://github.com/leopen10/kubernetes) | Application Flask déployée sur Kubernetes (HPA, healthchecks, Ingress) | Kubernetes, Flask, Python |
+| [AWS Infrastructure](https://github.com/leopen10/aws-test-projet-build) | VPC, ALB et Auto Scaling sur AWS | AWS, Terraform, CloudWatch |
+| [Django + Docker sur EC2](https://github.com/leopen10/django-ecom) | Nginx, HTTPS et CI/CD automatisé | Docker, EC2, Nginx, Certbot |
 
 ---
 
@@ -60,13 +59,12 @@ cloud robustes et des pipelines CI/CD automatisés. 4 projets hands-on sur GitHu
 
 ---
 
-## 🏅 Certifications
+## 🏅 Formation & certifications
 
-- ✅ CCNA 1 & 2 (Cisco)
-- ✅ DELF B2 Français
+- 🎓 Mastère Systèmes, Réseaux & Cloud — ESGI (alternance, 2026-2028)
+- 📘 CCNA 1 & 2 (cours Cisco Networking Academy)
 - ✅ Les fondements du DevOps (LinkedIn Learning)
-- 🔄 AWS Cloud Practitioner — mai 2026
-- 🔄 Terraform Associate — sept. 2026
+- ✅ DELF B2 Français
 
 ---
 

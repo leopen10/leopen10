@@ -46,9 +46,10 @@ $ whoami
 | Projet | Description | Stack |
 |--------|-------------|-------|
 | [CI/CD Pipeline — 5 microservices](https://github.com/leopen10/test-devops) | Pipeline GitHub Actions, déploiement Docker Swarm, reverse proxy Traefik | GitHub Actions, Docker, Prometheus |
-| [Kubernetes Flask](https://github.com/leopen10/kubernetes) | Application Flask déployée sur Kubernetes (HPA, healthchecks, Ingress) | Kubernetes, Flask, Python |
-| [AWS Infrastructure](https://github.com/leopen10/aws-test-projet-build) | VPC, ALB et Auto Scaling sur AWS | AWS, Terraform, CloudWatch |
-| [Django + Docker sur EC2](https://github.com/leopen10/django-ecom) | Nginx, HTTPS et CI/CD automatisé | Docker, EC2, Nginx, Certbot |
+| [CloudApp](https://github.com/leopen10/cloudapp) | Application en microservices avec pipeline CI/CD GitHub Actions et déploiement sur AWS | GitHub Actions, Docker, AWS |
+| [Hardening CIS](https://github.com/leopen10/hardening-platform) | Durcissement de systèmes Linux selon les recommandations CIS | Linux |
+| [Self-Healing Infrastructure](https://github.com/leopen10/self-healing-infra) | Détection d’incidents et correction automatique de l’infrastructure | Linux |
+| [Observabilité](https://github.com/leopen10/observability-platform) | Supervision et observabilité de l’infrastructure | Prometheus, Grafana |
 
 ---
 
